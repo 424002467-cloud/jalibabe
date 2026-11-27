@@ -1,17 +1,38 @@
-# jalibabe
+# Jalibabe – Filipino Food Ordering and Table Reservation App
 
-A new Flutter project.
+## Project Overview
+Jalibabe is a mobile application designed for a Filipino karinderya. It allows users to browse Filipino food, add items to their cart, place demo orders, and make table reservations.
 
-## Getting Started
+## Features
+- Login screen
+- Home page with restaurant information
+- Food menu with categories
+- Popular food selections
+- Add and remove cart items
+- Automatic cart total calculation
+- Demo order confirmation
+- Table reservation form
+- Reservation confirmation
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- Visual Studio Code
+- Git and GitHub
+- Figma
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+1. Install Flutter.
+2. Clone this repository.
+3. Open the project folder in VS Code.
+4. Run `flutter pub get`.
+5. Run `flutter run`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Project Repository
+https://github.com/424002467-cloud/jalibabe
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Developer
+Dhenver Jhon Juania
+
+## Note
+This application is a student project prototype. Login, ordering, and reservation confirmations are demonstrations and do not use a live backend or payment system.
